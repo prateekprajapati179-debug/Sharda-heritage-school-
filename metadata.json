@@ -1,0 +1,6 @@
+{
+  "name": "Sharda Heritage School",
+  "description": "A complete, client-ready Indian school website demo with academics, admissions, facilities, faculty directory, notices, photo gallery, contact portal, and an interactive demo admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
